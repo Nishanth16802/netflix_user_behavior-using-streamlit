@@ -1,0 +1,51 @@
+User ID,Genre,Device,Subscription Plan,Watch Time (Hours),Rating,Age,Gender,Month
+1,Drama,Smart TV,Premium,45.5,4.5,28,Male,2026-01
+2,Comedy,Mobile,Standard,12.3,3.8,35,Female,2026-01
+3,Action,Laptop,Premium,67.2,4.2,42,Male,2026-01
+4,Documentary,Tablet,Basic,8.5,4.8,55,Female,2026-01
+5,Thriller,Smart TV,Premium,52.1,4.1,31,Male,2026-01
+6,Romance,Mobile,Standard,28.9,3.9,26,Female,2026-02
+7,Sci-Fi,Laptop,Premium,71.4,4.6,38,Male,2026-02
+8,Comedy,Smart TV,Premium,41.2,4.0,33,Female,2026-02
+9,Drama,Tablet,Basic,15.6,3.7,48,Male,2026-02
+10,Action,Mobile,Standard,36.8,4.3,29,Male,2026-02
+11,Documentary,Laptop,Premium,55.3,4.7,51,Female,2026-03
+12,Thriller,Smart TV,Standard,33.5,4.2,44,Male,2026-03
+13,Romance,Mobile,Basic,18.9,3.6,25,Female,2026-03
+14,Sci-Fi,Smart TV,Premium,62.7,4.5,40,Female,2026-03
+15,Comedy,Laptop,Premium,48.1,4.1,34,Male,2026-03
+16,Drama,Tablet,Standard,22.4,3.8,39,Female,2026-04
+17,Action,Smart TV,Premium,58.9,4.4,37,Male,2026-04
+18,Documentary,Mobile,Basic,11.2,4.6,58,Male,2026-04
+19,Thriller,Laptop,Premium,69.3,4.3,46,Female,2026-04
+20,Romance,Smart TV,Standard,25.7,3.9,27,Male,2026-04
+21,Sci-Fi,Mobile,Premium,45.8,4.5,43,Male,2026-05
+22,Comedy,Tablet,Basic,14.6,3.7,32,Female,2026-05
+23,Drama,Smart TV,Premium,53.2,4.4,30,Female,2026-05
+24,Action,Laptop,Standard,38.5,4.2,41,Male,2026-05
+25,Documentary,Smart TV,Premium,61.9,4.8,56,Female,2026-05
+26,Thriller,Mobile,Basic,19.3,4.0,28,Male,2026-06
+27,Romance,Laptop,Premium,47.6,4.1,36,Female,2026-06
+28,Sci-Fi,Tablet,Standard,32.1,4.4,45,Male,2026-06
+29,Comedy,Smart TV,Premium,54.7,4.2,35,Female,2026-06
+30,Drama,Mobile,Basic,20.8,3.8,49,Male,2026-06
+31,Action,Laptop,Premium,66.4,4.5,50,Female,2026-01
+32,Documentary,Smart TV,Standard,29.5,4.7,54,Male,2026-01
+33,Thriller,Tablet,Premium,44.9,4.1,33,Female,2026-01
+34,Romance,Mobile,Basic,16.2,3.9,24,Male,2026-01
+35,Sci-Fi,Smart TV,Premium,59.3,4.6,47,Male,2026-01
+36,Comedy,Laptop,Standard,35.7,4.0,38,Female,2026-02
+37,Drama,Mobile,Premium,51.4,4.3,31,Male,2026-02
+38,Action,Smart TV,Basic,23.9,4.2,52,Female,2026-02
+39,Documentary,Laptop,Premium,63.1,4.8,60,Male,2026-02
+40,Thriller,Mobile,Standard,40.2,4.4,29,Male,2026-02
+41,Romance,Smart TV,Premium,46.8,4.0,32,Female,2026-03
+42,Sci-Fi,Tablet,Basic,18.5,4.5,44,Male,2026-03
+43,Comedy,Smart TV,Premium,57.9,4.1,39,Female,2026-03
+44,Drama,Laptop,Standard,25.3,3.9,48,Male,2026-03
+45,Action,Mobile,Premium,69.6,4.6,41,Female,2026-03
+46,Documentary,Smart TV,Basic,12.8,4.6,57,Male,2026-04
+47,Thriller,Laptop,Premium,48.7,4.3,36,Female,2026-04
+48,Romance,Mobile,Standard,22.1,3.8,26,Male,2026-04
+49,Sci-Fi,Smart TV,Premium,64.2,4.5,53,Male,2026-04
+50,Comedy,Tablet,Premium,42.5,4.2,34,Female,2026-04
